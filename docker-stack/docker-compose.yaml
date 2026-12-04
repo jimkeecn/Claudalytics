@@ -57,7 +57,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: grafana/grafana:11.4.0
+    image: grafana/grafana:12.4.16
     container_name: claudalytics-grafana
     ports:
       - "127.0.0.1:13000:3000"

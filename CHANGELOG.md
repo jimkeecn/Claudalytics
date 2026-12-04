@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+
+- **The "Inspect value" drawer of a table no longer closes on its own.** Grafana 11.4 builds every table row again when a refresh brings new data, and the drawer belongs to its row, so the dashboard's 30-second refresh closed it while you were reading. The stack now runs Grafana 12.4.16 (`docker-stack/docker-compose.yaml`), where the rows stay in place and the drawer stays open. To take the new image, run `docker compose up -d grafana` in `docker-stack/`. Grafana updates its own database at the first start, so going back to 11.4 needs a new `claudalytics-grafana-data` volume. The dashboard file isn't changed.
+
 ## [2.0.0] - 2026-11-21
 
 ### Added
