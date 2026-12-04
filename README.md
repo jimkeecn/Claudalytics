@@ -12,7 +12,7 @@ Zero cloud dependencies. Your data stays on your machine.
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Plugin-blueviolet)](<>)
 [![ClickHouse](https://img.shields.io/badge/ClickHouse-24.8-yellow)](<>)
-[![Grafana](https://img.shields.io/badge/Grafana-11.4-orange)](<>)
+[![Grafana](https://img.shields.io/badge/Grafana-12.4-orange)](<>)
 
 [Installation](#installation) · [Features](#features) · [Updating](#updating) · [Team Use](#team-use) · [Changelog](CHANGELOG.md)
 
